@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="{{ site.locale | slice: 0, 2 }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include seo.html %}
+  <link rel="icon" href="{{ '/images/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/css/plain.css' | relative_url }}">
+</head>
+<body>
+  <header>
+    {% if page.url == '/' %}<h1>{{ site.name | escape }}</h1>{% endif %}
+    <nav aria-label="Main navigation">
+      {% unless page.url == '/' %}<a href="{{ '/' | relative_url }}">Home</a> · {% endunless %}
+      {% for link in site.data.navigation.main %}
+        <a href="{{ link.url | relative_url }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.title | escape }}</a>{% unless forloop.last %} · {% endunless %}
+      {% endfor %}
+    </nav>
+  </header>
+
+  <main>
+    {% unless page.url == '/' %}<h1>{{ page.title | escape }}</h1>{% endunless %}
+    {{ content }}
+  </main>
+
+  <footer>
+    <hr>
+    <small><a href="mailto:{{ site.author.email }}">Email</a> · <a href="{{ '/sitemap/' | relative_url }}">Sitemap</a></small>
+  </footer>
+</body>
+</html>

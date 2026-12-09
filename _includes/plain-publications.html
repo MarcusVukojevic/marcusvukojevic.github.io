@@ -1,0 +1,28 @@
+{% assign papers = site.data.publications %}
+{% if papers and papers.size > 0 %}
+{% assign paper_limit = include.limit | default: papers.size %}
+<ol>
+  {% for paper in papers limit:paper_limit %}
+    {% assign paper_url = paper.arxiv_url | default: paper.doi_url | default: paper.url | default: paper.openalex_url %}
+    <li itemscope itemtype="https://schema.org/ScholarlyArticle">
+      <strong itemprop="headline">{% if paper_url %}<a href="{{ paper_url | escape }}" itemprop="url">{{ paper.title | escape }}</a>{% else %}{{ paper.title | escape }}{% endif %}</strong>
+      {% if paper.year %} ({{ paper.year | escape }}){% endif %}
+      {% if paper.authors.size > 0 %}<br>{{ paper.authors | join: ', ' | escape }}{% endif %}
+      {% unless include.compact %}
+        <br><em>{{ paper.journal_ref | default: 'Preprint' | escape }}</em>{% if paper.arxiv_id %} · arXiv:{{ paper.arxiv_id | escape }}{% endif %}{% if paper.primary_category and paper.primary_category != '' %} · {{ paper.primary_category | escape }}{% endif %}
+        {% if paper.pdf_url %} · <a href="{{ paper.pdf_url | escape }}">PDF</a>{% endif %}
+        {% if paper.doi_url and paper.doi_url != paper_url %} · <a href="{{ paper.doi_url | escape }}">DOI</a>{% endif %}
+        {% if paper.openalex_url and paper.arxiv_url == nil and paper.openalex_url != paper_url %} · <a href="{{ paper.openalex_url | escape }}">OpenAlex</a>{% endif %}
+        {% if paper.abstract and paper.abstract != '' %}
+          <details>
+            <summary>Abstract</summary>
+            <p itemprop="abstract">{{ paper.abstract | escape }}</p>
+          </details>
+        {% endif %}
+      {% endunless %}
+    </li>
+  {% endfor %}
+</ol>
+{% else %}
+<p>See <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a> for my publications.</p>
+{% endif %}
