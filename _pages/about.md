@@ -43,7 +43,9 @@ Away from work, I spend a lot of time in the Dolomites, play ice hockey, and tak
 ## Research
 {: #focus-title}
 
-How many distinct designs that meet a set of constraints can we generate on a fixed compute budget? In my latest first-author paper, [Evolutionary One-Step Generators (EGO)](https://arxiv.org/abs/2610.08367), we use evolution strategies to train a compact model that proposes a complete graph in one neural-network pass. The goal is to quickly build a library with many different candidates worth evaluating.
+I work on ways to generate lots of different designs quickly and cheaply. With [Evolutionary One-Step Generators (EGO)](https://arxiv.org/abs/2610.08367), we use evolution strategies to train a small model that can propose a whole graph in one pass.
+
+What I like about having a library of candidates is that you get to compare more ideas before spending time in the lab. In biology, you could compare fluorescent dyes for imaging living cells and pick a few to test for brightness and how long they last under the microscope. In materials discovery, you could screen potential battery electrolytes for how well they conduct ions and how stable they are, then choose which ones to make and test.
 
 I’ve also worked on language-model factuality and compression, and on benchmarks for learning on program graphs. [More about my research]({{ '/research/' | relative_url }}).
 
