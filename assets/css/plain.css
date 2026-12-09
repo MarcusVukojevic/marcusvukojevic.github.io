@@ -15,9 +15,17 @@ li + li {
   margin-top: 0.35em;
 }
 
-.portrait {
+.home-photos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0.75rem;
   margin: 1rem 0;
-  max-width: 27rem;
+}
+
+.portrait {
+  margin: 0;
+  max-width: 15rem;
 }
 
 .photos {
@@ -36,6 +44,17 @@ li + li {
   width: auto;
   height: 8rem;
   object-fit: contain;
+}
+
+.home-photos .photos {
+  flex: 1 1 23.5rem;
+  max-width: 24rem;
+  align-items: flex-start;
+  margin: 0;
+}
+
+.home-photos .photos img {
+  height: 6rem;
 }
 
 figcaption {

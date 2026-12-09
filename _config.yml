@@ -23,7 +23,7 @@ repository               : "MarcusVukojevic/marcusvukojevic.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "marcus-vukojevic.jpg"
+  avatar           : "marcus-climbing.jpg"
   name             : "Marcus Vukojevic"
   pronouns         : # example: "she/her"  
   bio              : "PhD researcher in AI, building reliable and efficient intelligent systems."

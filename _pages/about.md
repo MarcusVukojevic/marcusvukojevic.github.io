@@ -9,10 +9,34 @@ Hi, I’m Marcus. I’m a PhD student in artificial intelligence at the Universi
 
 [Email](mailto:{{ site.author.email }}) · [Google Scholar]({{ site.author.googlescholar }}) · [GitHub](https://github.com/{{ site.author.github }}) · [LinkedIn](https://www.linkedin.com/in/{{ site.author.linkedin }}/)
 
-<figure class="portrait">
-  <a href="{{ '/images/marcus-vukojevic.jpg' | relative_url }}"><img src="{{ '/images/marcus-vukojevic.jpg' | relative_url }}" alt="Marcus Vukojevic crossing the finish line at a mountain race" width="1800" height="1200" fetchpriority="high"></a>
-  <figcaption>At the finish of a mountain race.</figcaption>
-</figure>
+<div class="home-photos">
+  <figure class="portrait">
+    <a href="{{ '/images/marcus-climbing.jpg' | relative_url }}"><img src="{{ '/images/marcus-climbing.jpg' | relative_url }}" alt="Marcus Vukojevic wearing a helmet and climbing harness in the Dolomites" width="958" height="949" fetchpriority="high"></a>
+    <figcaption>Climbing in the Dolomites.</figcaption>
+  </figure>
+  <div class="photos">
+    <figure>
+      <a href="{{ '/images/marcus-vukojevic.jpg' | relative_url }}"><img src="{{ '/images/marcus-vukojevic.jpg' | relative_url }}" alt="Marcus Vukojevic crossing the finish line of the Dolomyths Skyrace" width="1800" height="1200" decoding="async"></a>
+      <figcaption>Dolomyths Skyrace<br>My home race</figcaption>
+    </figure>
+    <figure>
+      <a href="{{ '/images/beyond-ai/milky-way.jpg' | relative_url }}"><img src="{{ '/images/beyond-ai/milky-way.jpg' | relative_url }}" alt="The Milky Way in a dark, star-filled sky" width="1800" height="1350" decoding="async"></a>
+      <figcaption>Milky Way from home</figcaption>
+    </figure>
+    <figure>
+      <a href="{{ '/images/beyond-ai/deep-sky.jpg' | relative_url }}"><img src="{{ '/images/beyond-ai/deep-sky.jpg' | relative_url }}" alt="A spiral galaxy surrounded by a dense field of stars" width="1080" height="1774" decoding="async"></a>
+      <figcaption>Deep sky</figcaption>
+    </figure>
+    <figure>
+      <a href="{{ '/images/beyond-ai/dolomites.jpg' | relative_url }}"><img src="{{ '/images/beyond-ai/dolomites.jpg' | relative_url }}" alt="Forested valleys and rocky peaks of the Dolomites" width="1400" height="1866" decoding="async"></a>
+      <figcaption>Dolomites</figcaption>
+    </figure>
+    <figure>
+      <a href="{{ '/images/beyond-ai/hockey.jpg' | relative_url }}"><img src="{{ '/images/beyond-ai/hockey.jpg' | relative_url }}" alt="Marcus Vukojevic in a yellow and black hockey jersey" width="1200" height="1728" decoding="async"></a>
+      <figcaption>On the ice</figcaption>
+    </figure>
+  </div>
+</div>
 
 ## Research
 {: #focus-title}
@@ -38,20 +62,5 @@ I work on trustworthy language models, model compression, and one-step graph gen
 {: #beyond-title}
 
 I run and climb in the Dolomites and have done a few skyrunning races. I played hockey for years in Val di Fassa and now play in Trento. On clear nights, I like photographing the Milky Way and trying to pick out a bit more of what’s up there.
-
-<div class="photos">
-  <figure>
-    <a href="{{ '/images/beyond-ai/dolomites.jpg' | relative_url }}"><img src="{{ '/images/beyond-ai/dolomites.jpg' | relative_url }}" alt="Forested valleys and rocky peaks of the Dolomites" width="1400" height="1866" loading="lazy" decoding="async"></a>
-    <figcaption>Dolomites</figcaption>
-  </figure>
-  <figure>
-    <a href="{{ '/images/beyond-ai/hockey.jpg' | relative_url }}"><img src="{{ '/images/beyond-ai/hockey.jpg' | relative_url }}" alt="Marcus Vukojevic in a yellow and black hockey jersey" width="1200" height="1728" loading="lazy" decoding="async"></a>
-    <figcaption>On the ice</figcaption>
-  </figure>
-  <figure>
-    <a href="{{ '/images/beyond-ai/milky-way.jpg' | relative_url }}"><img src="{{ '/images/beyond-ai/milky-way.jpg' | relative_url }}" alt="The Milky Way in a dark, star-filled sky" width="1800" height="1350" loading="lazy" decoding="async"></a>
-    <figcaption>Milky Way</figcaption>
-  </figure>
-</div>
 
 [More photos and life away from work]({{ '/beyond-ai/' | relative_url }})

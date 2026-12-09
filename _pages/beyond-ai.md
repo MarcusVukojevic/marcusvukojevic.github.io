@@ -9,7 +9,7 @@ Away from work, I'm usually in the mountains, on the ice, or out with a camera a
 
 ## Mountain running and climbing
 
-I run and climb in the Dolomites. I've taken part in a few skyrunning races and enjoy the combination of endurance, technical terrain, and having to pay attention to every step. Climbing has its own kind of problem solving: a small change in how I move can make a sequence work.
+I run and climb in the Dolomites. I've taken part in a few skyrunning races, including my home race, the Dolomyths Skyrace. I enjoy the combination of endurance, technical terrain, and having to pay attention to every step. Climbing has its own kind of problem solving: a small change in how I move can make a sequence work.
 
 ## Ice hockey
 
@@ -29,7 +29,7 @@ I love astronomy and astrophotography. On clear nights, I take my camera out to 
   </figure>
   <figure>
     <a href="{{ '/images/beyond-ai/milky-way.jpg' | relative_url }}"><img src="{{ '/images/beyond-ai/milky-way.jpg' | relative_url }}" alt="The Milky Way stretching across a dark, star-filled sky" width="1800" height="1350" loading="lazy" decoding="async"></a>
-    <figcaption>Milky Way</figcaption>
+    <figcaption>Milky Way from home</figcaption>
   </figure>
   <figure>
     <a href="{{ '/images/beyond-ai/hockey.jpg' | relative_url }}"><img src="{{ '/images/beyond-ai/hockey.jpg' | relative_url }}" alt="Marcus Vukojevic skating in a yellow and black jersey during an ice hockey game" width="1200" height="1728" loading="lazy" decoding="async"></a>
