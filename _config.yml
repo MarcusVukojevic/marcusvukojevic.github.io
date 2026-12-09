@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Marcus Vukojevic"
 title_separator          : "-"
 name                     : &name "Marcus Vukojevic"
-description              : &description "PhD researcher in Artificial Intelligence at the University of Trento, working on trustworthy LLMs, one-step graph generation, model efficiency, and applied AI."
+description              : &description "PhD researcher in Artificial Intelligence at the University of Trento, working on one-step graph generation and evolutionary algorithms for low-cost candidate sampling."
 url                      : https://marcusvukojevic.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,7 +26,7 @@ author:
   avatar           : "marcus-climbing.jpg"
   name             : "Marcus Vukojevic"
   pronouns         : # example: "she/her"  
-  bio              : "PhD researcher in AI, building reliable and efficient intelligent systems."
+  bio              : "PhD researcher in AI, working on one-step graph generation and evolutionary algorithms."
   location         : "Trento, Italy"
   employer         : "University of Trento"
   uri              : # URL

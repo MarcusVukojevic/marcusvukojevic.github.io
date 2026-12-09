@@ -10,7 +10,7 @@ excerpt: "Education, research, professional experience, selected recognition, sk
 ## Education
 {: #education-title}
 
-- **PhD in Artificial Intelligence**, University of Trento, November 2025 to present. Scholarship recipient. My research covers trustworthy language models, hallucination detection, one-step graph generation, and efficient AI.
+- **PhD in Artificial Intelligence**, University of Trento, November 2025 to present. Scholarship recipient. My current research focuses on one-step graph generation and evolutionary algorithms. I’ve also worked on language-model factuality and efficiency.
 - **MSc in Artificial Intelligence Systems**, University of Trento, 110/110. Coursework included SAT and logic, genetic programming, BioAI, graph neural networks, and computer vision. My research focused on LLM pruning and graph regression benchmarks.
 - **BSc in Computer Science**, University of Trento, September 2017 to March 2022. Software development and programming, alongside international programmes in innovation, entrepreneurship, and technology.
 
@@ -32,7 +32,7 @@ excerpt: "Education, research, professional experience, selected recognition, sk
 ## Skills & languages
 {: #skills-title}
 
-- **Research.** LLMs, probabilistic circuits, one-step graph generation, graph neural networks, generative models, and computer vision.
+- **Research.** One-step graph generation, evolutionary algorithms, graph neural networks, generative models, LLMs, probabilistic circuits, and computer vision.
 - **Engineering.** Full-stack AI systems, product development, data analysis, technical roadmaps, and model deployment.
 - **Leadership.** Strategic planning, team leadership, communication, and creative problem solving.
 - **Languages.** Italian (native), English, Serbo-Croatian and Ladin (advanced), and German (basic).

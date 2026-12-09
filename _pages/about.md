@@ -2,10 +2,12 @@
 layout: plain
 permalink: /
 title: "Marcus Vukojevic"
-excerpt: "AI researcher and full-stack engineer in Trento. Research, software projects, mountain running, hockey, and astrophotography."
+excerpt: "AI researcher and full-stack engineer in Trento. I work on one-step graph generation and evolutionary algorithms to build diverse candidate libraries with low sampling cost."
 ---
 
-Hi, I’m Marcus. I’m a PhD student in artificial intelligence at the University of Trento and a full-stack engineer. Away from work, I spend a lot of time in the Dolomites, play ice hockey, and take my camera out when the night sky is clear.
+Hi, I’m Marcus. I’m a PhD student in artificial intelligence at the University of Trento and a full-stack engineer. My current research combines graph generation and evolutionary algorithms to build diverse libraries of candidate designs with limited time and compute.
+
+Away from work, I spend a lot of time in the Dolomites, play ice hockey, and take my camera out when the night sky is clear.
 
 [Email](mailto:{{ site.author.email }}) · [Google Scholar]({{ site.author.googlescholar }}) · [GitHub](https://github.com/{{ site.author.github }}) · [LinkedIn](https://www.linkedin.com/in/{{ site.author.linkedin }}/)
 
@@ -41,7 +43,9 @@ Hi, I’m Marcus. I’m a PhD student in artificial intelligence at the Universi
 ## Research
 {: #focus-title}
 
-I work on trustworthy language models, model compression, and one-step graph generation. I’m particularly interested in detecting when a language model is about to hallucinate and intervening only when needed. I’ve also worked on benchmarks for learning on program graphs. [More about my research]({{ '/research/' | relative_url }}).
+How many distinct designs that meet a set of constraints can we generate on a fixed compute budget? In my latest first-author paper, [Evolutionary One-Step Generators (EGO)](https://arxiv.org/abs/2610.08367), we use evolution strategies to train a compact model that proposes a complete graph in one neural-network pass. The goal is to quickly build a library with many different candidates worth evaluating.
+
+I’ve also worked on language-model factuality and compression, and on benchmarks for learning on program graphs. [More about my research]({{ '/research/' | relative_url }}).
 
 ## Recent papers
 
