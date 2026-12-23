@@ -58,6 +58,7 @@ I’ve also worked on language-model factuality and compression, and on benchmar
 ## Projects
 {: #work-title}
 
+- [Stargazer]({{ '/projects/stargazer/' | relative_url }}) is a telescope network I’m building for amateur astronomers and researchers. The Rubin LSST Transients and Variable Stars collaboration [invited me to present it in Palermo]({{ '/projects/stargazer/#palermo' | relative_url }}).
 - [Tone](https://iltone.com/) helps people translate, write, and learn Ladin. I built it with local speakers.
 - [SPaRKLE](https://www.esa.int/Education/ESA_Academy_Experiments_programme/Meet_the_Team_SPaRKLE) is an ESA Space Rider experiment. I lead the software and AI work for clustering gamma-ray events.
 - [Lidy](https://lidy.guide/) is a live multilingual guest assistant that hotels and other accommodations can share via QR code.

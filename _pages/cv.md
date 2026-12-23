@@ -25,6 +25,7 @@ excerpt: "Education, research, professional experience, selected recognition, sk
 ## Recognition
 {: #recognition-cv-title}
 
+- **Invited talk.** [Stargazer]({{ '/projects/stargazer/#palermo' | relative_url }}) at the [Rubin LSST Transients and Variable Stars Science Collaboration meeting](https://indico.ict.inaf.it/event/3688/program), Palermo, Italy, 16 December 2026.
 - **ESA Academy Experiments Programme.** Software and AI work-package lead for SPaRKLE, a gamma-ray payload for Space Rider.
 - **University of Trento AI Challenge.** Winning team for predictive maintenance in water-treatment plants.
 - **NASA World Wind Challenge, first prize.** Team lead for Sunrise, a project to optimise photovoltaic energy production.

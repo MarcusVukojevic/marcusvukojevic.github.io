@@ -2,8 +2,16 @@
 layout: plain
 title: "Projects"
 permalink: /projects/
-excerpt: "Selected projects spanning hospitality AI, language technology, space research, industrial AI, and production LLM systems."
+excerpt: "Selected projects in observational astronomy, language technology, space research, hospitality, and applied AI."
 ---
+
+<h2 id="stargazer">Stargazer</h2>
+
+I’m building Stargazer so researchers can ask amateur astronomers around the world to follow a star as it brightens or fades. When the Sun comes up at one telescope, someone farther west can take over.
+
+In December 2026, I gave an invited talk at the [Rubin LSST Transients and Variable Stars meeting](https://indico.ict.inaf.it/event/3688/program) in Palermo.
+
+[More about Stargazer]({{ '/projects/stargazer/' | relative_url }}) · [Try the demo](https://stargazernetwork.org/)
 
 <h2 id="tone">Tone</h2>
 
